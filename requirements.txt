@@ -2,4 +2,5 @@ datasets
 transformers
 tokenizers
 tqdm
+torch
 
